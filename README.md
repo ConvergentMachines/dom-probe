@@ -5,6 +5,9 @@
 [![bundle][bundle-src]][bundle-href]
 [![License][license-src]][license-href]
 
+> [!IMPORTANT]
+> 🚀 **RealDOM is transitioning from "@webqit/realdom" to "@convergentmachines/dom-probe".**
+
 A small, low-level utility for working with the (real) DOM in realtime!
 
 ## Documentation
